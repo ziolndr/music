@@ -1,0 +1,7 @@
+{
+  "vertical": "music",
+  "sources": [
+    "music",
+    "musicbrainz"
+  ]
+}

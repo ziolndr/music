@@ -12,8 +12,7 @@
     "audio"
   ],
   "sources": [
-    "music",
-    "musicbrainz"
+    "music"
   ],
   "tagline": "Find music by mood, texture, and meaning.",
   "placeholder": "Describe the sound, stance, memory, or emotional function.",
@@ -23,5 +22,7 @@
     "a song for rebuilding yourself without pretending it did not hurt"
   ],
   "accent": "#e7c9ff",
-  "renderer": "music-v1"
+  "renderer": "music-v1",
+  "mode": "passthrough",
+  "field_dir": "/Users/joeltroutii/ARBITER_VERTICAL_FIELDS/music"
 }
