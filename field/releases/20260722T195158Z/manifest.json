@@ -1,0 +1,4859 @@
+{
+  "schema_version": 1,
+  "vertical": "music",
+  "product": "MUSIC",
+  "domain": "music.actualgeneralintelligence.com",
+  "renderer": "music-v1",
+  "release_id": "20260722T195158Z",
+  "created_at": "2026-07-22T19:51:59.446275+00:00",
+  "measurement": {
+    "dimensions": 72,
+    "use_freq": true
+  },
+  "admission": {
+    "types": [
+      "music",
+      "record",
+      "track",
+      "album",
+      "audio"
+    ],
+    "bridge_sources": [
+      "music",
+      "musicbrainz"
+    ]
+  },
+  "count": 351768,
+  "units": 603,
+  "shards": [
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000001/manifest.json",
+      "count": 196,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T06:05:16.859146+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000002/manifest.json",
+      "count": 181,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T06:10:26.642457+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000003/manifest.json",
+      "count": 106,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T06:15:33.433030+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000004/manifest.json",
+      "count": 193,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T06:20:48.149976+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000005/manifest.json",
+      "count": 5000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T06:41:39.036475+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000006/manifest.json",
+      "count": 5000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T06:43:10.146500+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000007/manifest.json",
+      "count": 5000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T06:44:57.962971+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000008/manifest.json",
+      "count": 5000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T06:47:18.538960+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000009/manifest.json",
+      "count": 5000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T06:49:26.412413+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000010/manifest.json",
+      "count": 5000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T06:51:48.330017+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000011/manifest.json",
+      "count": 5000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T06:53:53.113336+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000012/manifest.json",
+      "count": 5000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T06:55:51.354121+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000013/manifest.json",
+      "count": 5000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T06:57:52.391562+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000014/manifest.json",
+      "count": 5000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T07:00:49.063621+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000015/manifest.json",
+      "count": 5000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T07:04:02.074130+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000016/manifest.json",
+      "count": 5000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T07:06:14.831744+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000017/manifest.json",
+      "count": 5000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T07:08:30.253471+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000018/manifest.json",
+      "count": 5000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T07:10:38.327530+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000019/manifest.json",
+      "count": 5000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T07:13:38.285606+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000020/manifest.json",
+      "count": 5000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T07:15:57.024019+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000021/manifest.json",
+      "count": 5000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T07:18:50.948864+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000022/manifest.json",
+      "count": 5000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T07:21:28.042268+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000023/manifest.json",
+      "count": 5000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T07:23:35.979765+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000024/manifest.json",
+      "count": 5000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T07:25:56.766989+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000025/manifest.json",
+      "count": 5000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T07:28:57.288807+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000026/manifest.json",
+      "count": 5000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T07:31:34.528900+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000027/manifest.json",
+      "count": 5000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T07:34:25.926147+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000028/manifest.json",
+      "count": 5000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T07:36:53.817018+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000029/manifest.json",
+      "count": 5000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T07:39:10.644794+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000030/manifest.json",
+      "count": 5000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T07:41:56.791442+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000031/manifest.json",
+      "count": 5000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T07:44:23.885003+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000032/manifest.json",
+      "count": 5000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T07:46:40.963565+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000033/manifest.json",
+      "count": 2633,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T07:47:54.853568+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000034/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T08:05:22.287866+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000035/manifest.json",
+      "count": 687,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T08:06:16.212872+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000036/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T08:33:42.229877+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000037/manifest.json",
+      "count": 500,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T08:34:38.194730+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000038/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T09:04:32.555321+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000039/manifest.json",
+      "count": 511,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T09:05:10.729633+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000040/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T09:35:31.276985+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000041/manifest.json",
+      "count": 679,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T09:36:21.520982+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000042/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T10:06:29.876116+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000043/manifest.json",
+      "count": 691,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T10:07:22.725277+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000044/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T10:37:26.214172+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000045/manifest.json",
+      "count": 557,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T10:38:09.874963+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000046/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T11:08:26.602974+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000047/manifest.json",
+      "count": 669,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T11:09:18.102546+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000048/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T11:39:15.918862+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000049/manifest.json",
+      "count": 615,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T11:40:00.088727+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000050/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T12:10:26.713841+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000051/manifest.json",
+      "count": 836,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T12:11:35.506564+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000052/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T12:41:30.713660+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000053/manifest.json",
+      "count": 694,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T12:43:01.982076+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000054/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T13:12:28.486606+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000055/manifest.json",
+      "count": 747,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T13:13:18.951527+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000056/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T13:43:22.052579+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000057/manifest.json",
+      "count": 732,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T13:44:13.445745+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000058/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T14:14:15.243213+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000059/manifest.json",
+      "count": 168,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T14:14:27.809204+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000060/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T14:45:13.985502+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000061/manifest.json",
+      "count": 791,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T14:46:11.645257+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000062/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T15:16:17.596336+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000063/manifest.json",
+      "count": 601,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T15:16:57.562603+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000064/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T15:47:18.034833+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000065/manifest.json",
+      "count": 632,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T15:48:03.110790+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000066/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T16:18:11.451538+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000067/manifest.json",
+      "count": 336,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T16:18:36.661841+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000068/manifest.json",
+      "count": 969,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T16:49:48.167457+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000069/manifest.json",
+      "count": 1,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T17:19:02.588812+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000070/manifest.json",
+      "count": 3,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T18:20:50.345548+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000071/manifest.json",
+      "count": 1,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T18:51:30.590162+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000072/manifest.json",
+      "count": 1,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T21:26:02.586622+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000073/manifest.json",
+      "count": 2,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T21:56:31.167910+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000074/manifest.json",
+      "count": 16,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T22:27:25.498208+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000075/manifest.json",
+      "count": 24,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T22:58:12.781044+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000076/manifest.json",
+      "count": 8,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T23:28:58.881103+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000077/manifest.json",
+      "count": 6,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T23:59:49.871090+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000078/manifest.json",
+      "count": 26,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T00:30:40.350285+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000079/manifest.json",
+      "count": 10,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T01:01:29.365248+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000080/manifest.json",
+      "count": 13,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T01:32:27.583382+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000081/manifest.json",
+      "count": 2,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T03:35:30.371907+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000082/manifest.json",
+      "count": 4,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T04:37:12.377816+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000083/manifest.json",
+      "count": 141,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T17:02:03.716620+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000084/manifest.json",
+      "count": 81,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T17:09:22.260758+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000085/manifest.json",
+      "count": 259,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T17:32:53.194691+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000086/manifest.json",
+      "count": 103,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T17:42:46.543628+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000087/manifest.json",
+      "count": 34,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T17:45:39.453348+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000088/manifest.json",
+      "count": 61,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T17:49:04.084670+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000089/manifest.json",
+      "count": 57,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T17:54:52.093310+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000090/manifest.json",
+      "count": 205,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T18:02:01.822719+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000091/manifest.json",
+      "count": 123,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T18:17:58.651080+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000092/manifest.json",
+      "count": 39,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T18:23:51.960691+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000093/manifest.json",
+      "count": 48,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T18:26:51.393049+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000094/manifest.json",
+      "count": 104,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T18:42:25.999236+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000095/manifest.json",
+      "count": 68,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T18:43:16.385694+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000096/manifest.json",
+      "count": 196,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T18:56:34.783096+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000097/manifest.json",
+      "count": 177,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T19:12:16.892708+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000098/manifest.json",
+      "count": 116,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T19:24:44.048411+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000099/manifest.json",
+      "count": 168,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T19:59:11.934201+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000100/manifest.json",
+      "count": 193,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T20:14:33.792111+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000101/manifest.json",
+      "count": 291,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T20:21:30.870395+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000102/manifest.json",
+      "count": 157,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T20:21:45.977456+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000103/manifest.json",
+      "count": 67,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T20:22:35.032085+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000104/manifest.json",
+      "count": 131,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T20:39:03.084270+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000105/manifest.json",
+      "count": 128,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T20:39:34.683191+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000106/manifest.json",
+      "count": 131,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T20:41:19.946703+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000107/manifest.json",
+      "count": 101,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T20:48:39.131191+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000108/manifest.json",
+      "count": 54,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T21:02:01.840740+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000109/manifest.json",
+      "count": 56,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T21:26:24.069015+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000110/manifest.json",
+      "count": 15,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T21:26:26.721838+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000111/manifest.json",
+      "count": 177,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T21:37:07.466491+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000112/manifest.json",
+      "count": 162,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T21:40:15.462341+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000113/manifest.json",
+      "count": 64,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T21:57:03.813714+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000114/manifest.json",
+      "count": 35,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T22:24:28.658720+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000115/manifest.json",
+      "count": 42,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T22:37:30.962250+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000116/manifest.json",
+      "count": 113,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T22:50:49.362536+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000117/manifest.json",
+      "count": 31,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T22:53:36.437306+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000118/manifest.json",
+      "count": 108,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T23:00:25.578587+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000119/manifest.json",
+      "count": 124,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T23:16:45.367478+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000120/manifest.json",
+      "count": 195,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T23:36:00.698886+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000121/manifest.json",
+      "count": 231,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T23:39:58.810741+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000122/manifest.json",
+      "count": 79,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T23:55:06.922552+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000123/manifest.json",
+      "count": 133,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T00:07:20.558678+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000124/manifest.json",
+      "count": 203,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T00:14:04.951983+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000125/manifest.json",
+      "count": 28,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T00:14:09.227278+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000126/manifest.json",
+      "count": 340,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T00:21:25.000389+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000127/manifest.json",
+      "count": 133,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T00:30:04.947049+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000128/manifest.json",
+      "count": 205,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T00:47:48.257135+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000129/manifest.json",
+      "count": 115,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T00:48:13.281769+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000130/manifest.json",
+      "count": 396,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T01:05:27.560081+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000131/manifest.json",
+      "count": 341,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T01:10:14.367177+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000132/manifest.json",
+      "count": 167,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T01:37:14.933906+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000133/manifest.json",
+      "count": 201,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T01:49:48.929755+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000134/manifest.json",
+      "count": 278,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T02:02:32.660488+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000135/manifest.json",
+      "count": 166,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T02:18:05.369845+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000136/manifest.json",
+      "count": 162,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T02:30:48.219280+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000137/manifest.json",
+      "count": 189,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T02:46:29.651117+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000138/manifest.json",
+      "count": 259,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T02:56:07.452201+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000139/manifest.json",
+      "count": 190,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T03:11:51.035765+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000140/manifest.json",
+      "count": 298,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T03:42:57.587574+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000141/manifest.json",
+      "count": 283,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T04:10:56.401664+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000142/manifest.json",
+      "count": 166,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T04:20:23.009187+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000143/manifest.json",
+      "count": 215,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T04:23:58.507807+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000144/manifest.json",
+      "count": 77,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T04:33:28.997725+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000145/manifest.json",
+      "count": 182,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T04:46:14.580797+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000146/manifest.json",
+      "count": 208,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T04:49:48.981193+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000147/manifest.json",
+      "count": 56,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T05:02:17.136067+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000148/manifest.json",
+      "count": 64,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T05:14:59.881680+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000149/manifest.json",
+      "count": 205,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T05:21:39.553378+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000150/manifest.json",
+      "count": 139,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T05:22:06.387312+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000151/manifest.json",
+      "count": 94,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T05:22:30.473681+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000152/manifest.json",
+      "count": 188,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T05:29:26.651998+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000153/manifest.json",
+      "count": 286,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T05:36:10.294578+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000154/manifest.json",
+      "count": 213,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T05:54:49.798070+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000155/manifest.json",
+      "count": 377,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T06:10:46.754962+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000156/manifest.json",
+      "count": 591,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T06:26:56.707420+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000157/manifest.json",
+      "count": 392,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T06:27:43.336149+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000158/manifest.json",
+      "count": 165,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T06:48:39.260570+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000159/manifest.json",
+      "count": 377,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T07:16:50.720761+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000160/manifest.json",
+      "count": 199,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T07:29:15.692463+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000161/manifest.json",
+      "count": 336,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T07:48:15.586889+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000162/manifest.json",
+      "count": 59,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T08:06:50.834862+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000163/manifest.json",
+      "count": 145,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T08:16:35.262125+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000164/manifest.json",
+      "count": 111,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T08:17:00.956868+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000165/manifest.json",
+      "count": 92,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T08:20:32.102992+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000166/manifest.json",
+      "count": 179,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T08:21:11.217893+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000167/manifest.json",
+      "count": 58,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T08:24:21.312981+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000168/manifest.json",
+      "count": 370,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T08:40:27.319090+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000169/manifest.json",
+      "count": 522,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T09:05:26.330446+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000170/manifest.json",
+      "count": 515,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T09:12:00.751955+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000171/manifest.json",
+      "count": 292,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T09:15:14.454648+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000172/manifest.json",
+      "count": 401,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T09:22:05.688710+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000173/manifest.json",
+      "count": 307,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T09:25:23.386944+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000174/manifest.json",
+      "count": 273,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T09:28:56.485515+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000175/manifest.json",
+      "count": 314,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T09:41:44.501361+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000176/manifest.json",
+      "count": 245,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T09:42:03.529285+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000177/manifest.json",
+      "count": 259,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T09:42:36.635476+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000178/manifest.json",
+      "count": 235,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T09:49:05.106695+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000179/manifest.json",
+      "count": 273,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T09:58:48.010231+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000180/manifest.json",
+      "count": 548,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T10:03:03.310569+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000181/manifest.json",
+      "count": 446,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T10:12:15.429735+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000182/manifest.json",
+      "count": 453,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T10:21:53.782663+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000183/manifest.json",
+      "count": 467,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T10:46:52.078578+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000184/manifest.json",
+      "count": 487,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T10:47:36.621701+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000185/manifest.json",
+      "count": 504,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T11:09:19.473643+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000186/manifest.json",
+      "count": 473,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T11:37:12.082506+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000187/manifest.json",
+      "count": 255,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T11:40:13.212065+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000188/manifest.json",
+      "count": 247,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T11:59:03.454924+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000189/manifest.json",
+      "count": 270,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T12:05:34.664064+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000190/manifest.json",
+      "count": 389,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T12:12:24.054584+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000191/manifest.json",
+      "count": 463,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T12:34:17.252423+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000192/manifest.json",
+      "count": 274,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T12:49:47.416451+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000193/manifest.json",
+      "count": 275,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T12:59:20.268656+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000194/manifest.json",
+      "count": 357,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T13:09:08.925802+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000195/manifest.json",
+      "count": 292,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T13:15:34.107609+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000196/manifest.json",
+      "count": 567,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T13:31:36.584944+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000197/manifest.json",
+      "count": 340,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T13:50:08.289571+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000198/manifest.json",
+      "count": 740,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T13:54:09.697346+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000199/manifest.json",
+      "count": 615,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T14:03:50.550173+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000200/manifest.json",
+      "count": 302,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T14:22:11.508118+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000201/manifest.json",
+      "count": 370,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T14:25:55.147823+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000202/manifest.json",
+      "count": 198,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T14:32:19.189350+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000203/manifest.json",
+      "count": 313,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T14:51:21.413018+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000204/manifest.json",
+      "count": 237,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T14:57:51.052664+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000205/manifest.json",
+      "count": 501,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T15:07:56.554099+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000206/manifest.json",
+      "count": 359,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T15:14:15.886251+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000207/manifest.json",
+      "count": 337,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T15:29:59.418036+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000208/manifest.json",
+      "count": 753,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T15:40:10.938060+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000209/manifest.json",
+      "count": 354,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T15:43:20.788206+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000210/manifest.json",
+      "count": 331,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T15:44:02.635348+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000211/manifest.json",
+      "count": 517,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T15:56:45.783872+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000212/manifest.json",
+      "count": 34,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T15:56:51.559921+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000213/manifest.json",
+      "count": 144,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T15:59:57.118634+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000214/manifest.json",
+      "count": 292,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T16:00:48.401206+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000215/manifest.json",
+      "count": 272,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T16:13:29.510863+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000216/manifest.json",
+      "count": 226,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T16:17:11.039309+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000217/manifest.json",
+      "count": 477,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T16:33:13.733507+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000218/manifest.json",
+      "count": 228,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T16:33:41.810363+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000219/manifest.json",
+      "count": 488,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T16:46:35.350642+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000220/manifest.json",
+      "count": 165,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T16:55:52.557544+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000221/manifest.json",
+      "count": 491,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T17:05:49.913027+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000222/manifest.json",
+      "count": 220,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T17:21:33.488665+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000223/manifest.json",
+      "count": 380,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T17:40:22.006165+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000224/manifest.json",
+      "count": 389,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T17:50:13.269554+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000225/manifest.json",
+      "count": 295,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T17:50:42.871562+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000226/manifest.json",
+      "count": 336,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T17:57:16.929085+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000227/manifest.json",
+      "count": 138,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T18:03:49.154295+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000228/manifest.json",
+      "count": 541,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T18:19:59.045953+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000229/manifest.json",
+      "count": 378,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T18:29:39.616600+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000230/manifest.json",
+      "count": 350,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T18:48:06.859213+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000231/manifest.json",
+      "count": 290,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T18:54:37.845667+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000232/manifest.json",
+      "count": 489,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T19:16:38.356956+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000233/manifest.json",
+      "count": 263,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T19:32:09.089932+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000234/manifest.json",
+      "count": 579,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T19:36:01.814011+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000235/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T23:05:41.321515+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000236/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T23:09:13.652389+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000237/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T23:12:40.869673+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000238/manifest.json",
+      "count": 935,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T23:18:43.534038+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000239/manifest.json",
+      "count": 935,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T23:25:53.999523+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000240/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T23:32:08.750738+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000241/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T23:42:56.606989+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000242/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T23:52:05.396364+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000243/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T23:59:33.279695+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000244/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T00:08:52.109461+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000245/manifest.json",
+      "count": 462,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T00:15:52.437555+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000246/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T00:27:25.475027+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000247/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T00:33:58.878160+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000248/manifest.json",
+      "count": 268,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T00:38:44.108170+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000249/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T01:03:53.360526+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000250/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:01:05.869707+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000251/manifest.json",
+      "count": 442,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:02:09.670351+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000252/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:03:56.712997+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000253/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:06:01.814423+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000254/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:08:32.902680+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000255/manifest.json",
+      "count": 599,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:10:24.536321+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000256/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:12:37.058418+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000257/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:14:50.790196+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000258/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:16:22.348824+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000259/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:19:33.271175+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000260/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:21:32.134791+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000261/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:23:36.334853+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000262/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:25:29.568281+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000263/manifest.json",
+      "count": 628,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:26:59.951716+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000264/manifest.json",
+      "count": 687,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:28:47.000369+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000265/manifest.json",
+      "count": 569,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:29:48.020374+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000266/manifest.json",
+      "count": 525,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:31:11.635350+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000267/manifest.json",
+      "count": 148,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:31:30.866530+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000268/manifest.json",
+      "count": 165,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:33:37.286208+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000269/manifest.json",
+      "count": 559,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:35:29.949321+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000270/manifest.json",
+      "count": 164,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:36:33.860523+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000271/manifest.json",
+      "count": 367,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:37:04.317291+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000272/manifest.json",
+      "count": 210,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:37:21.866935+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000273/manifest.json",
+      "count": 181,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:37:56.611241+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000274/manifest.json",
+      "count": 105,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:38:14.705220+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000275/manifest.json",
+      "count": 562,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:38:58.810844+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000276/manifest.json",
+      "count": 249,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:39:20.723336+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000277/manifest.json",
+      "count": 120,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:39:36.440969+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000278/manifest.json",
+      "count": 454,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:40:13.192383+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000279/manifest.json",
+      "count": 119,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:40:25.047834+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000280/manifest.json",
+      "count": 413,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:40:58.877384+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000281/manifest.json",
+      "count": 292,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:41:21.319556+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000282/manifest.json",
+      "count": 218,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:41:57.238387+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000283/manifest.json",
+      "count": 89,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:42:10.277214+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000284/manifest.json",
+      "count": 503,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:42:48.935830+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000285/manifest.json",
+      "count": 113,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:43:13.252117+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000286/manifest.json",
+      "count": 190,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:43:43.604259+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000287/manifest.json",
+      "count": 499,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:44:20.383289+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000288/manifest.json",
+      "count": 193,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:44:50.022407+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000289/manifest.json",
+      "count": 164,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:45:07.219419+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000290/manifest.json",
+      "count": 332,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:45:34.272907+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000291/manifest.json",
+      "count": 260,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:46:21.121792+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000292/manifest.json",
+      "count": 343,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:46:55.253470+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000293/manifest.json",
+      "count": 157,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:47:17.082094+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000294/manifest.json",
+      "count": 555,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:48:00.012648+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000295/manifest.json",
+      "count": 89,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:48:11.371723+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000296/manifest.json",
+      "count": 109,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:48:33.553423+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000297/manifest.json",
+      "count": 465,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:49:08.868142+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000298/manifest.json",
+      "count": 168,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:49:33.811260+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000299/manifest.json",
+      "count": 233,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:50:09.844629+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000300/manifest.json",
+      "count": 424,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:50:41.119346+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000301/manifest.json",
+      "count": 258,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:51:02.832089+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000302/manifest.json",
+      "count": 192,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:51:33.370314+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000303/manifest.json",
+      "count": 106,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:51:49.319346+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000304/manifest.json",
+      "count": 515,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:52:27.889258+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000305/manifest.json",
+      "count": 193,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:52:47.290265+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000306/manifest.json",
+      "count": 236,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:53:27.817770+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000307/manifest.json",
+      "count": 547,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:54:10.612618+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000308/manifest.json",
+      "count": 214,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:54:31.493289+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000309/manifest.json",
+      "count": 270,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:55:01.101121+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000310/manifest.json",
+      "count": 408,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:55:31.382442+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000311/manifest.json",
+      "count": 317,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:56:08.612493+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000312/manifest.json",
+      "count": 130,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:56:38.609705+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000313/manifest.json",
+      "count": 598,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:57:29.912966+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000314/manifest.json",
+      "count": 321,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:58:24.932354+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000315/manifest.json",
+      "count": 322,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:59:04.214984+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000316/manifest.json",
+      "count": 365,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:59:55.135673+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000317/manifest.json",
+      "count": 94,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:00:13.977064+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000318/manifest.json",
+      "count": 185,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:00:39.101760+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000319/manifest.json",
+      "count": 65,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:00:51.111306+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000320/manifest.json",
+      "count": 558,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:01:42.832820+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000321/manifest.json",
+      "count": 166,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:01:59.917245+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000322/manifest.json",
+      "count": 238,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:02:23.090823+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000323/manifest.json",
+      "count": 443,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:03:09.699444+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000324/manifest.json",
+      "count": 201,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:03:29.546192+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000325/manifest.json",
+      "count": 366,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:04:05.664821+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000326/manifest.json",
+      "count": 468,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:04:53.010595+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000327/manifest.json",
+      "count": 280,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:05:21.121461+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000328/manifest.json",
+      "count": 239,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:06:51.676013+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000329/manifest.json",
+      "count": 138,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:07:54.285757+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000330/manifest.json",
+      "count": 522,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:09:13.340030+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000331/manifest.json",
+      "count": 153,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:10:16.131350+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000332/manifest.json",
+      "count": 153,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:11:11.869663+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000333/manifest.json",
+      "count": 552,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:13:00.172139+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000334/manifest.json",
+      "count": 195,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:14:01.887599+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000335/manifest.json",
+      "count": 249,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:15:36.203198+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000336/manifest.json",
+      "count": 407,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:16:29.528334+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000337/manifest.json",
+      "count": 330,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:17:02.139342+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000338/manifest.json",
+      "count": 269,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:17:47.382834+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000339/manifest.json",
+      "count": 177,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:18:11.622999+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000340/manifest.json",
+      "count": 571,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:19:01.315050+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000341/manifest.json",
+      "count": 221,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:19:41.402071+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000342/manifest.json",
+      "count": 236,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:20:08.801545+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000343/manifest.json",
+      "count": 503,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:20:51.110624+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000344/manifest.json",
+      "count": 226,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:21:19.999450+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000345/manifest.json",
+      "count": 282,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:21:59.847706+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000346/manifest.json",
+      "count": 412,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:22:43.964543+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000347/manifest.json",
+      "count": 280,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:23:22.489632+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000348/manifest.json",
+      "count": 376,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:24:10.813211+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000349/manifest.json",
+      "count": 192,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:24:30.506863+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000350/manifest.json",
+      "count": 185,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:25:00.772708+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000351/manifest.json",
+      "count": 204,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:25:19.902058+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000352/manifest.json",
+      "count": 518,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:25:59.135683+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000353/manifest.json",
+      "count": 223,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:26:29.086859+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000354/manifest.json",
+      "count": 418,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:27:17.473323+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000355/manifest.json",
+      "count": 336,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:27:46.338725+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000356/manifest.json",
+      "count": 411,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:28:36.037861+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000357/manifest.json",
+      "count": 257,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:29:11.941054+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000358/manifest.json",
+      "count": 303,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:29:53.337350+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000359/manifest.json",
+      "count": 552,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:30:42.506117+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000360/manifest.json",
+      "count": 213,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:31:15.406305+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000361/manifest.json",
+      "count": 303,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:31:53.823679+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000362/manifest.json",
+      "count": 406,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:32:26.596666+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000363/manifest.json",
+      "count": 347,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:33:29.391851+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000364/manifest.json",
+      "count": 174,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:33:51.116153+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000365/manifest.json",
+      "count": 528,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:34:39.900233+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000366/manifest.json",
+      "count": 248,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:35:04.113882+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000367/manifest.json",
+      "count": 321,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:35:47.543693+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000368/manifest.json",
+      "count": 580,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:36:37.485985+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000369/manifest.json",
+      "count": 253,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:37:06.226848+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000370/manifest.json",
+      "count": 396,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:37:50.331134+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000371/manifest.json",
+      "count": 372,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:38:20.660373+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000372/manifest.json",
+      "count": 305,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:38:50.475408+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000373/manifest.json",
+      "count": 415,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:39:44.181811+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000374/manifest.json",
+      "count": 207,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:40:05.674947+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000375/manifest.json",
+      "count": 580,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:40:54.064667+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000376/manifest.json",
+      "count": 210,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:41:17.022299+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000377/manifest.json",
+      "count": 315,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:42:06.808609+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000378/manifest.json",
+      "count": 536,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:42:58.617536+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000379/manifest.json",
+      "count": 266,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:43:25.041384+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000380/manifest.json",
+      "count": 397,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:44:12.613395+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000381/manifest.json",
+      "count": 518,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:44:55.991648+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000382/manifest.json",
+      "count": 331,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:45:31.096222+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000383/manifest.json",
+      "count": 406,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:46:20.453213+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000384/manifest.json",
+      "count": 155,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:46:44.119119+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000385/manifest.json",
+      "count": 292,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:47:16.213261+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000386/manifest.json",
+      "count": 481,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:48:05.249205+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000387/manifest.json",
+      "count": 474,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:48:52.047841+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000388/manifest.json",
+      "count": 284,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:49:23.200306+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000389/manifest.json",
+      "count": 281,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:49:55.342330+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000390/manifest.json",
+      "count": 208,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:50:20.481132+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000391/manifest.json",
+      "count": 368,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:50:59.754416+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000392/manifest.json",
+      "count": 572,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:51:55.452897+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000393/manifest.json",
+      "count": 321,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:52:29.126996+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000394/manifest.json",
+      "count": 378,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:53:18.139532+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000395/manifest.json",
+      "count": 302,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:53:48.540959+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000396/manifest.json",
+      "count": 510,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:54:50.619481+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000397/manifest.json",
+      "count": 313,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:55:20.563787+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000398/manifest.json",
+      "count": 716,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:56:21.564867+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000399/manifest.json",
+      "count": 445,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:57:12.294474+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000400/manifest.json",
+      "count": 439,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:58:03.277716+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000401/manifest.json",
+      "count": 598,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:59:05.100204+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000402/manifest.json",
+      "count": 517,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:00:05.638226+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000403/manifest.json",
+      "count": 525,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:01:19.255940+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000404/manifest.json",
+      "count": 344,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:01:51.385649+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000405/manifest.json",
+      "count": 496,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:02:53.902807+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000406/manifest.json",
+      "count": 343,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:03:27.836072+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000407/manifest.json",
+      "count": 565,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:04:15.624785+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000408/manifest.json",
+      "count": 359,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:04:56.962708+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000409/manifest.json",
+      "count": 509,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:05:49.151563+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000410/manifest.json",
+      "count": 658,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:06:44.266505+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000411/manifest.json",
+      "count": 294,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:07:20.920016+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000412/manifest.json",
+      "count": 490,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:08:15.829994+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000413/manifest.json",
+      "count": 543,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:09:05.496158+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000414/manifest.json",
+      "count": 281,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:09:42.042450+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000415/manifest.json",
+      "count": 297,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:10:17.745313+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000416/manifest.json",
+      "count": 413,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:11:49.106384+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000417/manifest.json",
+      "count": 683,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:13:19.747727+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000418/manifest.json",
+      "count": 321,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:13:57.679133+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000419/manifest.json",
+      "count": 510,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:15:38.993918+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000420/manifest.json",
+      "count": 653,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:16:50.035340+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000421/manifest.json",
+      "count": 316,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:18:10.410047+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000422/manifest.json",
+      "count": 535,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:19:56.641997+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000423/manifest.json",
+      "count": 476,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:21:26.031902+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000424/manifest.json",
+      "count": 523,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:22:26.556263+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000425/manifest.json",
+      "count": 497,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:23:22.754946+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000426/manifest.json",
+      "count": 426,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:24:13.329007+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000427/manifest.json",
+      "count": 761,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:25:24.371782+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000428/manifest.json",
+      "count": 285,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:26:01.334373+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000429/manifest.json",
+      "count": 558,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:27:07.017182+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000430/manifest.json",
+      "count": 353,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:27:50.625468+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000431/manifest.json",
+      "count": 564,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:28:51.325121+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000432/manifest.json",
+      "count": 417,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:29:40.139519+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000433/manifest.json",
+      "count": 506,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:30:30.324477+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000434/manifest.json",
+      "count": 329,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:31:05.816453+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000435/manifest.json",
+      "count": 497,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:31:55.515901+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000436/manifest.json",
+      "count": 152,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:32:16.184897+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000437/manifest.json",
+      "count": 303,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:32:51.827037+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000438/manifest.json",
+      "count": 393,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:33:31.962616+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000439/manifest.json",
+      "count": 238,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:34:00.474364+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000440/manifest.json",
+      "count": 261,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:34:31.395008+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000441/manifest.json",
+      "count": 233,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:34:49.881188+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000442/manifest.json",
+      "count": 224,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:35:15.937517+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000443/manifest.json",
+      "count": 183,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:35:39.891551+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000444/manifest.json",
+      "count": 325,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:36:09.566288+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000445/manifest.json",
+      "count": 316,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:37:03.392954+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000446/manifest.json",
+      "count": 597,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:37:58.245173+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000447/manifest.json",
+      "count": 229,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:38:19.983425+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000448/manifest.json",
+      "count": 467,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:39:13.483097+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000449/manifest.json",
+      "count": 376,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:39:52.159899+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000450/manifest.json",
+      "count": 208,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:40:10.431027+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000451/manifest.json",
+      "count": 415,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:40:57.647008+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000452/manifest.json",
+      "count": 348,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:41:47.834092+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000453/manifest.json",
+      "count": 273,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:42:13.540112+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000454/manifest.json",
+      "count": 151,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:42:37.529973+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000455/manifest.json",
+      "count": 191,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:42:58.979295+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000456/manifest.json",
+      "count": 425,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:43:36.109345+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000457/manifest.json",
+      "count": 256,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:44:07.023885+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000458/manifest.json",
+      "count": 419,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:44:58.142376+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000459/manifest.json",
+      "count": 401,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:45:32.964094+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000460/manifest.json",
+      "count": 268,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:46:02.382795+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000461/manifest.json",
+      "count": 666,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:47:14.811657+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000462/manifest.json",
+      "count": 514,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:47:58.633790+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000463/manifest.json",
+      "count": 418,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:48:33.153240+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000464/manifest.json",
+      "count": 241,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:49:03.849822+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000465/manifest.json",
+      "count": 262,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:49:32.032609+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000466/manifest.json",
+      "count": 250,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:49:57.254675+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000467/manifest.json",
+      "count": 378,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:50:42.073728+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000468/manifest.json",
+      "count": 295,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:51:30.127839+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000469/manifest.json",
+      "count": 414,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:52:11.789814+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000470/manifest.json",
+      "count": 375,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:52:57.866472+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000471/manifest.json",
+      "count": 390,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:53:45.203668+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000472/manifest.json",
+      "count": 571,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:54:35.699521+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000473/manifest.json",
+      "count": 423,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:55:20.576280+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000474/manifest.json",
+      "count": 474,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:56:10.681996+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000475/manifest.json",
+      "count": 411,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:56:53.345616+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000476/manifest.json",
+      "count": 267,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:57:21.453997+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000477/manifest.json",
+      "count": 479,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:58:25.458966+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000478/manifest.json",
+      "count": 301,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:58:57.150965+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000479/manifest.json",
+      "count": 330,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:59:33.465469+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000480/manifest.json",
+      "count": 314,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:00:10.469265+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000481/manifest.json",
+      "count": 452,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:01:01.824248+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000482/manifest.json",
+      "count": 493,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:01:45.289306+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000483/manifest.json",
+      "count": 196,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:02:14.630671+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000484/manifest.json",
+      "count": 321,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:02:59.324955+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000485/manifest.json",
+      "count": 103,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:03:21.991706+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000486/manifest.json",
+      "count": 361,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:03:54.165340+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000487/manifest.json",
+      "count": 179,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:04:11.002580+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000488/manifest.json",
+      "count": 219,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:04:46.238642+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000489/manifest.json",
+      "count": 225,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:05:11.309544+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000490/manifest.json",
+      "count": 305,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:05:42.995325+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000491/manifest.json",
+      "count": 352,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:06:18.241505+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000492/manifest.json",
+      "count": 190,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:06:36.381552+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000493/manifest.json",
+      "count": 458,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:07:27.229379+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000494/manifest.json",
+      "count": 421,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:08:12.633596+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000495/manifest.json",
+      "count": 229,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:08:39.198319+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000496/manifest.json",
+      "count": 275,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:09:19.825070+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000497/manifest.json",
+      "count": 185,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:09:44.359090+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000498/manifest.json",
+      "count": 195,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:10:02.619597+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000499/manifest.json",
+      "count": 372,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:10:42.852289+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000500/manifest.json",
+      "count": 196,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:11:20.016034+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000501/manifest.json",
+      "count": 262,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:11:52.871031+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000502/manifest.json",
+      "count": 405,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:14:33.039707+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000503/manifest.json",
+      "count": 136,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:16:22.878465+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000504/manifest.json",
+      "count": 305,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:17:50.184915+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000505/manifest.json",
+      "count": 439,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:19:13.340803+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000506/manifest.json",
+      "count": 135,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:20:13.511058+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000507/manifest.json",
+      "count": 162,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:21:24.559082+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000508/manifest.json",
+      "count": 298,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:22:03.215038+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000509/manifest.json",
+      "count": 386,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:22:41.729261+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000510/manifest.json",
+      "count": 551,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:23:39.215644+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000511/manifest.json",
+      "count": 464,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:24:33.297831+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000512/manifest.json",
+      "count": 289,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:25:14.377111+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000513/manifest.json",
+      "count": 651,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:26:06.849637+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000514/manifest.json",
+      "count": 270,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:26:40.785148+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000515/manifest.json",
+      "count": 449,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:27:30.622615+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000516/manifest.json",
+      "count": 607,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:28:29.893720+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000517/manifest.json",
+      "count": 335,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:29:04.140145+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000518/manifest.json",
+      "count": 357,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:29:48.174162+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000519/manifest.json",
+      "count": 513,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:30:34.151993+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000520/manifest.json",
+      "count": 639,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:31:29.397977+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000521/manifest.json",
+      "count": 193,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:31:55.762089+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000522/manifest.json",
+      "count": 246,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:32:22.707671+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000523/manifest.json",
+      "count": 394,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:32:55.982313+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000524/manifest.json",
+      "count": 233,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:33:18.804936+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000525/manifest.json",
+      "count": 436,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:34:09.829450+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000526/manifest.json",
+      "count": 575,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:34:57.094344+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000527/manifest.json",
+      "count": 199,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:35:21.062555+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000528/manifest.json",
+      "count": 170,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:35:41.121875+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000529/manifest.json",
+      "count": 266,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:36:07.888404+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000530/manifest.json",
+      "count": 532,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:37:00.222146+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000531/manifest.json",
+      "count": 301,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:37:50.371035+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000532/manifest.json",
+      "count": 412,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:38:37.273434+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000533/manifest.json",
+      "count": 562,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:39:23.732929+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000534/manifest.json",
+      "count": 210,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:39:50.683182+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000535/manifest.json",
+      "count": 306,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:40:24.875419+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000536/manifest.json",
+      "count": 343,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:41:00.716537+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000537/manifest.json",
+      "count": 236,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:41:29.461562+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000538/manifest.json",
+      "count": 465,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:42:27.458414+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000539/manifest.json",
+      "count": 353,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:42:59.138818+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000540/manifest.json",
+      "count": 431,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:43:43.749154+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000541/manifest.json",
+      "count": 190,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:44:09.373125+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000542/manifest.json",
+      "count": 203,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:44:38.575544+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000543/manifest.json",
+      "count": 594,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:45:30.267401+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000544/manifest.json",
+      "count": 210,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:46:06.832392+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000545/manifest.json",
+      "count": 471,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:46:50.939153+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000546/manifest.json",
+      "count": 535,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:47:37.034717+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000547/manifest.json",
+      "count": 259,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:48:07.020096+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000548/manifest.json",
+      "count": 247,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:48:32.590488+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000549/manifest.json",
+      "count": 495,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:49:17.403824+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000550/manifest.json",
+      "count": 137,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:49:37.951240+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000551/manifest.json",
+      "count": 382,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:50:18.351303+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000552/manifest.json",
+      "count": 520,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:51:12.047654+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000553/manifest.json",
+      "count": 117,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:51:36.030270+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000554/manifest.json",
+      "count": 348,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:52:26.294046+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000555/manifest.json",
+      "count": 186,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:52:57.952168+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000556/manifest.json",
+      "count": 124,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:53:11.357698+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000557/manifest.json",
+      "count": 397,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:53:59.732368+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000558/manifest.json",
+      "count": 489,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:54:43.351061+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000559/manifest.json",
+      "count": 272,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:55:18.151789+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000560/manifest.json",
+      "count": 441,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:56:00.709049+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000561/manifest.json",
+      "count": 189,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:56:33.293142+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000562/manifest.json",
+      "count": 108,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:56:45.132044+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000563/manifest.json",
+      "count": 201,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:57:06.136942+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000564/manifest.json",
+      "count": 120,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:57:22.288146+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000565/manifest.json",
+      "count": 430,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:58:06.990339+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000566/manifest.json",
+      "count": 139,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:58:24.098063+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000567/manifest.json",
+      "count": 409,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:59:13.518812+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000568/manifest.json",
+      "count": 431,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:59:53.730519+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000569/manifest.json",
+      "count": 129,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T12:00:14.984434+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000570/manifest.json",
+      "count": 283,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T12:00:41.042172+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000571/manifest.json",
+      "count": 65,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T12:00:52.014762+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000572/manifest.json",
+      "count": 327,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T12:01:24.019108+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000573/manifest.json",
+      "count": 316,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T12:02:16.360011+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000574/manifest.json",
+      "count": 346,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T12:02:52.783879+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000575/manifest.json",
+      "count": 532,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T12:03:45.986802+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000576/manifest.json",
+      "count": 212,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T12:04:16.538823+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000577/manifest.json",
+      "count": 509,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T12:05:07.967519+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000578/manifest.json",
+      "count": 317,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T12:05:48.164109+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000579/manifest.json",
+      "count": 334,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T12:06:27.521288+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000580/manifest.json",
+      "count": 572,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T12:07:30.415563+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000581/manifest.json",
+      "count": 187,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T12:07:52.044602+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000582/manifest.json",
+      "count": 196,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T12:08:21.174488+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000583/manifest.json",
+      "count": 236,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T12:08:44.220626+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000584/manifest.json",
+      "count": 226,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T12:09:08.957239+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000585/manifest.json",
+      "count": 357,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T12:09:57.133714+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000586/manifest.json",
+      "count": 198,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T12:10:19.233103+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000587/manifest.json",
+      "count": 477,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T12:11:06.407914+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000588/manifest.json",
+      "count": 196,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T12:11:43.927055+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000589/manifest.json",
+      "count": 332,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T12:12:19.107164+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000590/manifest.json",
+      "count": 187,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T12:12:37.423494+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000591/manifest.json",
+      "count": 403,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T12:13:23.141831+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000592/manifest.json",
+      "count": 437,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T12:14:07.447789+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000593/manifest.json",
+      "count": 168,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T12:14:25.423123+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000594/manifest.json",
+      "count": 261,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T12:14:50.981055+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000595/manifest.json",
+      "count": 142,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T12:15:16.758626+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000596/manifest.json",
+      "count": 494,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T12:16:46.328429+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000597/manifest.json",
+      "count": 197,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T12:18:33.096446+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000598/manifest.json",
+      "count": 197,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T12:18:47.775335+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000599/manifest.json",
+      "count": 216,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T12:19:56.492623+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000600/manifest.json",
+      "count": 414,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T12:21:29.647290+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000601/manifest.json",
+      "count": 212,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T12:22:53.812139+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000602/manifest.json",
+      "count": 319,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T12:24:54.351562+00:00"
+    },
+    {
+      "source": "music",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/music/shard-000603/manifest.json",
+      "count": 174,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T12:26:01.100012+00:00"
+    }
+  ],
+  "universal_snapshot": {
+    "count": 2304804,
+    "units": 6438,
+    "updated_at": "2026-07-22T11:27:14+00:00"
+  }
+}

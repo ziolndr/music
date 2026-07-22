@@ -1,0 +1,9 @@
+{
+  "name": "agi-music",
+  "private": false,
+  "version": "1.0.0",
+  "description": "Find music by mood, texture, and meaning.",
+  "scripts": {
+    "dev": "python3 server.py --port 8812"
+  }
+}

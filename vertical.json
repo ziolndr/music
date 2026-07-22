@@ -1,0 +1,27 @@
+{
+  "slug": "music",
+  "name": "MUSIC",
+  "repo": "agi-music",
+  "domain": "music.actualgeneralintelligence.com",
+  "filter": "music",
+  "types": [
+    "music",
+    "record",
+    "track",
+    "album",
+    "audio"
+  ],
+  "sources": [
+    "music",
+    "musicbrainz"
+  ],
+  "tagline": "Find music by mood, texture, and meaning.",
+  "placeholder": "Describe the sound, stance, memory, or emotional function.",
+  "examples": [
+    "cold synthesizers with real intimacy underneath",
+    "music that sounds elegant and slightly dangerous",
+    "a song for rebuilding yourself without pretending it did not hurt"
+  ],
+  "accent": "#e7c9ff",
+  "renderer": "music-v1"
+}
